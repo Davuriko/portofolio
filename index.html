@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Daffa Abdur Rasyid | Portofolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="shaderCanvas"></canvas>
+    <canvas id="cyberCanvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="DAVURIKO Logo" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home">
+      <div class="hero-inner">
+        <div class="hero-text hidden">
+          <div class="hero-eyebrow">Portofolio</div>
+          <h1>
+            Halo, Saya<br /><span class="hero-name">Daffa Abdur Rasyid</span>
+          </h1>
+          <div class="typing-container">
+            <span class="typing-prefix">&gt;</span>
+            <span class="typing-text" id="typingEl"></span>
+            <span class="cursor"></span>
+          </div>
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> Lihat Proyek
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i> Hubungi Saya
+            </a>
+          </div>
+        </div>
+
+        <!-- PROFILE CARD -->
+        <div class="profile-card-wrap hidden delay-2">
+          <div class="profile-card" id="profileCard">
+            <div class="card-inner" id="cardInner">
+              <!-- FRONT FACE -->
+              <div class="card-face card-front">
+                <div class="card-glow"></div>
+                <div class="profile-img-wrap">
+                  <img src="assets/images/profile.png" alt="Daffa Abdur Rasyid" />
+                  <div class="suit-overlay"></div>
+                </div>
+                <div class="spotlight" id="cardSpotlight"></div>
+                <div class="scanline"></div>
+                <div class="card-corner tl"></div>
+                <div class="card-corner tr"></div>
+                <div class="card-corner bl"></div>
+                <div class="card-corner br"></div>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="card-face card-back">
+                <div class="card-corner tl"></div>
+                <div class="card-corner tr"></div>
+                <div class="card-corner bl"></div>
+                <div class="card-corner br"></div>
+                <div class="card-back-content">
+                  <img
+                    src="assets/images/logo.png"
+                    alt="DAVURIKO Logo"
+                    class="card-back-logo"
+                  />
+                  <div class="card-back-name">DAFFA ABDUR RASYID</div>
+                  <div class="card-back-role">
+                    DAVURIKO · Informatika · 2025
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-wrap">
+        <div class="section-header hidden">
+          <div class="section-eyebrow">Mengenal Saya</div>
+          <h2>Tentang <span class="accent">Saya</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-img-side hidden delay-1">
+            <div class="about-photo-frame">
+              <img
+                src="assets/images/profile.png"
+                alt="Daffa Abdur Rasyid"
+                style="max-height: 480px"
+              />
+              <div class="about-photo-overlay"></div>
+            </div>
+            <div class="about-stat-box">
+              <div class="stat-num">9</div>
+              <div class="stat-label">Karya & Pengalaman</div>
+            </div>
+          </div>
+          <div class="about-text-side hidden delay-2">
+            <p>
+              Saya adalah mahasiswa
+              <strong>Informatika di Universitas Pradita</strong> dengan passion
+              mendalam pada pengembangan perangkat lunak dan desain digital yang
+              berdampak nyata.
+            </p>
+            <p>
+              Minat saya mencakup <strong>pengembangan web full-stack</strong>,
+              analisis data berbasis SQL, serta eksplorasi estetika sinematik
+              dalam pembuatan konten visual berkualitas tinggi.
+            </p>
+
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>Python</span><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>JavaScript</span><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>HTML / CSS</span><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>SQL</span><span class="skill-pct">72%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="72"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>UI/UX Design</span><span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>Video Editing</span><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-wrap">
+        <div class="section-header hidden">
+          <div class="section-eyebrow">Karya Terbaik</div>
+          <h2>Proyek & <span class="accent">Pengalaman</span></h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="project-category">
+          <h3 class="project-category-title">
+            <i class="fa-solid fa-code"></i> Web & Aplikasi
+          </h3>
+          <div class="project-grid">
+          <div class="project-card hidden delay-1" data-id="kampusbite">
+            <div class="project-card-tag">Full-Stack Web App</div>
+            <h3>KampusBite</h3>
+            <p>
+              Marketplace kuliner kampus dengan katalog dan pencarian menu,
+              keranjang, checkout WhatsApp, pelacakan pesanan, ulasan, serta
+              dashboard penjual dan admin.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="devicon-javascript-plain colored"
+                title="JavaScript"
+              ></i>
+              <i class="devicon-nodejs-plain colored" title="Node.js"></i>
+              <i class="devicon-mysql-plain colored" title="MySQL"></i>
+              <i
+                class="fa-solid fa-shield-halved"
+                style="color: #00f3ff"
+                title="Autentikasi & Otorisasi"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="project-card hidden delay-2" data-id="habit-builder">
+            <div class="project-card-tag">Productivity App · PWA</div>
+            <h3>Habit Builder</h3>
+            <p>
+              Aplikasi pelacak kebiasaan dan tujuan harian dengan progres
+              bulanan, streak, serta anggaran harian per kategori. Mendukung
+              tema terang/gelap, backup dan restore data, serta bisa dipasang
+              dan digunakan offline.
+            </p>
+            <div class="tech-icons">
+              <i class="devicon-html5-plain colored" title="HTML5"></i>
+              <i class="devicon-css3-plain colored" title="CSS3"></i>
+              <i
+                class="devicon-javascript-plain colored"
+                title="JavaScript"
+              ></i>
+              <i
+                class="fa-solid fa-mobile-screen-button"
+                style="color: #00f3ff"
+                title="Progressive Web App"
+              ></i>
+              <i
+                class="fa-solid fa-wifi"
+                style="color: #00f3ff"
+                title="Offline"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="project-card hidden delay-1" data-id="sdn-parapat">
+            <div class="project-card-tag">Web Development</div>
+            <h3>Sistem Presensi SDN Parapat 1</h3>
+            <p>
+              Pengembangan sistem presensi dan penilaian berbasis web interaktif
+              untuk efisiensi pendataan akademik dengan antarmuka responsif.
+            </p>
+            <div class="tech-icons">
+              <i class="devicon-html5-plain colored" title="HTML5"></i>
+              <i class="devicon-css3-plain colored" title="CSS3"></i>
+              <i
+                class="devicon-javascript-plain colored"
+                title="JavaScript"
+              ></i>
+              <i class="devicon-mysql-plain colored" title="MySQL"></i>
+              <i class="devicon-python-plain colored" title="Python"></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="project-category">
+          <h3 class="project-category-title">
+            <i class="fa-solid fa-magnifying-glass"></i> Riset & Media
+          </h3>
+          <h4 class="project-subcategory-title">Kewarganegaraan</h4>
+          <div class="project-grid">
+          <div class="project-card hidden delay-1" data-id="mbg-research">
+            <div class="project-card-tag">Riset & Dokumentasi</div>
+            <h3>Analisis Program Makan Bergizi Gratis</h3>
+            <p>
+              Studi kasus implementasi program MBG di SMK Muhammadiyah 9
+              Cidodol. Saya menyusun proposal dan blog WordPress, serta
+              mewawancarai narasumber dari sekolah dan dapur SPPG.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-magnifying-glass"
+                style="color: #00f3ff"
+                title="Riset Lapangan"
+              ></i>
+              <i
+                class="fa-brands fa-wordpress"
+                style="color: #00f3ff"
+                title="WordPress"
+              ></i>
+              <i
+                class="fa-solid fa-file-lines"
+                style="color: #00f3ff"
+                title="Penulisan Proposal"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="project-card hidden delay-2" data-id="mbg-podcast">
+            <div class="project-card-tag">Podcast & Wawancara</div>
+            <h3>Podcast Kewarganegaraan: Program MBG</h3>
+            <p>
+              Menggali pengalaman pelaksanaan MBG melalui wawancara di SMK
+              Muhammadiyah 9 Jakarta dan dapur SPPG, lalu mendokumentasikan
+              prosesnya dalam blog dan proposal.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-microphone"
+                style="color: #00f3ff"
+                title="Wawancara"
+              ></i>
+              <i
+                class="fa-solid fa-comments"
+                style="color: #00f3ff"
+                title="Komunikasi"
+              ></i>
+              <i
+                class="fa-brands fa-wordpress"
+                style="color: #00f3ff"
+                title="WordPress"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="project-card hidden delay-3" data-id="mbg-videographic">
+            <div class="project-card-tag">Videografis</div>
+            <h3>Di Balik Piring MBG</h3>
+            <p>
+              Membuat videografis animasi flat 2D berdurasi sekitar dua menit,
+              dengan dubbing dan teks, untuk menyampaikan temuan wawancara
+              tentang program MBG secara ringkas dan visual.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-film"
+                style="color: #c9a84c"
+                title="Animasi 2D"
+              ></i>
+              <i
+                class="fa-solid fa-microphone-lines"
+                style="color: #c9a84c"
+                title="Dubbing"
+              ></i>
+              <i
+                class="fa-solid fa-closed-captioning"
+                style="color: #c9a84c"
+                title="Teks Video"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          </div>
+        </div>
+
+        <div class="project-category">
+          <h3 class="project-category-title">
+            <i class="fa-solid fa-users"></i> Pengalaman & Organisasi
+          </h3>
+          <div class="project-grid">
+          <div class="project-card hidden delay-2" data-id="hackathon">
+            <div class="project-card-tag">Branding & Design</div>
+            <h3>Law & Otter Hackathon</h3>
+            <p>
+              Koordinasi penuh desain visual, moodboard, dan strategi branding
+              untuk acara AI-Cyber Investigation 2026.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-pen-nib"
+                style="color: #00f3ff"
+                title="UI/UX"
+              ></i>
+              <i
+                class="fa-solid fa-list-check"
+                style="color: #00f3ff"
+                title="Project Management"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="project-card hidden delay-1" data-id="carakadita">
+            <div class="project-card-tag">Apresiasi Organisasi</div>
+            <h3>Media Kreatif CARAKADITA</h3>
+            <p>
+              Mendapat apresiasi atas kontribusi dan kerja selama menjabat
+              sebagai Media Kreatif CARAKADITA periode 2025/2026.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-award"
+                style="color: #c9a84c"
+                title="Apresiasi"
+              ></i>
+              <i
+                class="fa-solid fa-photo-film"
+                style="color: #00f3ff"
+                title="Media Kreatif"
+              ></i>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="project-category">
+          <h3 class="project-category-title">
+            <i class="fa-solid fa-photo-film"></i> Konten Digital
+          </h3>
+          <div class="project-grid">
+          <div class="project-card hidden delay-3" data-id="davuriko">
+            <div class="project-card-tag">Content Creation</div>
+            <h3>DAVURIKO</h3>
+            <p>
+              Manajemen channel YouTube dengan estetika video ultra-realistis
+              dan sinematografi digital kontras tinggi.
+            </p>
+            <div class="tech-icons">
+              <i
+                class="fa-solid fa-video"
+                style="color: #c9a84c"
+                title="Video Editing"
+              ></i>
+              <i
+                class="fa-solid fa-copyright"
+                style="color: #c9a84c"
+                title="Branding"
+              ></i>
+              <a
+                href="https://www.youtube.com/channel/UCAP1yvxj6WDlfkgfGeewhQA"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Kunjungi channel YouTube DAVURIKO"
+                class="project-social-link"
+              >
+                <i
+                  class="fa-brands fa-youtube"
+                  style="color: #ff0033"
+                  title="YouTube"
+                ></i>
+              </a>
+            </div>
+            <div class="tech-label" aria-live="polite"></div>
+            <div class="project-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div id="projectModal" class="modal">
+      <div class="modal-content">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="Project" class="modal-img" />
+          <div class="modal-img-overlay"></div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-tag" id="modalTag">Proyek</div>
+          <h3 id="modalTitle">Judul Proyek</h3>
+          <p id="modalDesc">Deskripsi proyek.</p>
+          <div class="modal-project-links">
+            <a
+              id="modalLink"
+              class="btn btn-primary"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <span id="modalLinkLabel">Buka proyek</span>
+            </a>
+            <a
+              id="modalSourceLink"
+              class="btn btn-secondary"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >
+              <i class="fa-brands fa-github"></i>
+              <span id="modalSourceLinkLabel">Lihat source code</span>
+            </a>
+          </div>
+          <div class="modal-tech-divider"></div>
+          <div id="modalTech" class="tech-icons"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-wrap">
+        <div class="contact-inner hidden">
+          <div class="section-eyebrow">Terhubung</div>
+          <h2>Mari <span class="accent">Berkolaborasi</span></h2>
+          <div class="section-divider"></div>
+          <p>
+            Tertarik bekerja sama atau sekadar menyapa? Saya terbuka untuk
+            proyek freelance, kolaborasi kreatif, dan kesempatan baru.
+          </p>
+          <a
+            href="mailto:daffa06.yabika@gmail.com"
+            class="btn btn-primary"
+            style="margin: 0 auto; display: inline-flex"
+          >
+            <i class="fa-solid fa-envelope"></i> Kirim Email
+          </a>
+          <div class="contact-links">
+            <a href="mailto:daffa06.yabika@gmail.com" class="contact-link">
+              <i class="fa-solid fa-envelope"></i> daffa06.yabika@gmail.com
+            </a>
+            <a
+              href="https://github.com/Davuriko"
+              class="contact-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a
+              href="https://daffaabdurrasyidblog.wordpress.com/"
+              class="contact-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-wordpress"></i> Blog WordPress
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2026 <span class="footer-accent">Daffa Abdur Rasyid</span>. All
+        rights reserved. Built with passion.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
