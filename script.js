@@ -420,8 +420,7 @@ const projectData = {
     tag: "Riset & Dokumentasi",
     title: "Analisis Program Makan Bergizi Gratis",
     desc: "Proyek kelompok berupa studi kasus implementasi Program Makan Bergizi Gratis di SMK Muhammadiyah 9 Cidodol, Jakarta Selatan. Kontribusi saya mencakup penyusunan proposal, pengelolaan blog WordPress, dan wawancara dengan narasumber dari pihak sekolah serta dapur SPPG.",
-    image:
-      "https://daffaabdurrasyidblog.wordpress.com/wp-content/uploads/2026/10/visual_mbg-1-edited.png?w=1024",
+    image: "assets/images/mbg-program.png",
     link: "https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/",
     linkLabel: "Lihat proyek di WordPress",
     tech: `<i class="fa-solid fa-magnifying-glass" style="color:#00f3ff;"></i><i class="fa-brands fa-wordpress" style="color:#00f3ff;"></i><i class="fa-solid fa-file-lines" style="color:#00f3ff;"></i>`,
@@ -430,8 +429,7 @@ const projectData = {
     tag: "Podcast & Wawancara",
     title: "Podcast Kewarganegaraan: Program MBG",
     desc: "Mewawancarai narasumber di SMK Muhammadiyah 9 Jakarta dan dapur SPPG sebagai bagian dari proyek podcast tentang pelaksanaan Program Makan Bergizi Gratis. Saya juga mengerjakan blog WordPress dan proposal proyek.",
-    image:
-      "https://daffaabdurrasyidblog.wordpress.com/wp-content/uploads/2026/10/visual_mbg-1-edited.png?w=1024",
+    image: "assets/images/mbg-program.png",
     link: "https://daffaabdurrasyidblog.wordpress.com/2026/10/27/podcast-video-grafis/",
     linkLabel: "Lihat podcast di WordPress",
     tech: `<i class="fa-solid fa-microphone" style="color:#00f3ff;"></i><i class="fa-solid fa-comments" style="color:#00f3ff;"></i><i class="fa-brands fa-wordpress" style="color:#00f3ff;"></i>`,
@@ -440,8 +438,7 @@ const projectData = {
     tag: "Videografis",
     title: "Di Balik Piring MBG",
     desc: "Membuat videografis animasi flat 2D berdurasi sekitar dua menit, dilengkapi dubbing dan teks. Video ini merangkum hasil wawancara dari pihak dapur SPPG dan sekolah mengenai pelaksanaan, tantangan, serta evaluasi Program Makan Bergizi Gratis.",
-    image:
-      "https://daffaabdurrasyidblog.wordpress.com/wp-content/uploads/2026/10/visual_mbg-1-edited.png?w=1024",
+    image: "assets/images/mbg-program.png",
     link: "https://daffaabdurrasyidblog.wordpress.com/2026/11/17/video-gravis/",
     linkLabel: "Lihat videografis di WordPress",
     tech: `<i class="fa-solid fa-film" style="color:#c9a84c;"></i><i class="fa-solid fa-microphone-lines" style="color:#c9a84c;"></i><i class="fa-solid fa-closed-captioning" style="color:#c9a84c;"></i>`,
@@ -482,6 +479,24 @@ const projectData = {
     linkLabel: "Lihat sertifikat (PDF)",
     tech: `<i class="fa-solid fa-award" style="color:#c9a84c;"></i><i class="fa-solid fa-photo-film" style="color:#00f3ff;"></i>`,
   },
+  "scout-instructor": {
+    tag: "Pengalaman Mengajar · Keahlian Non-Akademik",
+    title: "Pengajar Pramuka SDN Parapat 1",
+    desc: "Selama dua tahun, saya menjadi pengajar Pramuka di SDN Parapat 1. Saya mendampingi siswa dalam kegiatan dan latihan kepramukaan, serta mengikuti berbagai lomba Pramuka bersama mereka.",
+    gallery: [
+      {
+        src: "assets/images/pramuka-lomba-lt-ii.jpeg",
+        alt: "Daffa bersama regu Pramuka di Lomba Tingkat II",
+        caption: "Lomba Tingkat II (LT-II)",
+      },
+      {
+        src: "assets/images/pramuka-dokumentasi.jpeg",
+        alt: "Dokumentasi kegiatan lomba bersama regu Pramuka SDN Parapat 1",
+        caption: "Dokumentasi kegiatan Pramuka",
+      },
+    ],
+    tech: `<i class="fa-solid fa-compass" style="color:#00f3ff;"></i><i class="fa-solid fa-people-group" style="color:#c9a84c;"></i>`,
+  },
 };
 
 const modal = document.getElementById("projectModal");
@@ -490,6 +505,7 @@ const modalLink = document.getElementById("modalLink");
 const modalLinkLabel = document.getElementById("modalLinkLabel");
 const modalSourceLink = document.getElementById("modalSourceLink");
 const modalSourceLinkLabel = document.getElementById("modalSourceLinkLabel");
+const modalGallery = document.getElementById("modalGallery");
 
 document.querySelectorAll(".project-card").forEach((card) => {
   card.addEventListener("click", function () {
@@ -501,8 +517,25 @@ document.querySelectorAll(".project-card").forEach((card) => {
     document.getElementById("modalDesc").textContent = d.desc;
     const modalImage = document.getElementById("modalImg");
     const modalImageWrap = modalImage.parentElement;
-    modalImageWrap.hidden = !d.image;
-    if (d.image) modalImage.src = d.image;
+    modalGallery.hidden = !d.gallery;
+    modalGallery.replaceChildren();
+    if (d.gallery) {
+      modalImageWrap.hidden = true;
+      d.gallery.forEach((photo) => {
+        const figure = document.createElement("figure");
+        const image = document.createElement("img");
+        const caption = document.createElement("figcaption");
+        image.src = photo.src;
+        image.alt = photo.alt;
+        image.loading = "lazy";
+        caption.textContent = photo.caption;
+        figure.append(image, caption);
+        modalGallery.appendChild(figure);
+      });
+    } else {
+      modalImageWrap.hidden = !d.image;
+      if (d.image) modalImage.src = d.image;
+    }
     document.getElementById("modalTech").innerHTML = d.tech;
     modalLink.hidden = !d.link;
     if (d.link) {
