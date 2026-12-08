@@ -401,8 +401,18 @@ const projectData = {
     tag: "Productivity App · PWA",
     title: "Habit Builder",
     desc: "Aplikasi pelacak kebiasaan dan tujuan harian yang menyimpan data di perangkat. Fitur yang saya kembangkan mencakup pencatatan kebiasaan harian, ringkasan progres dan streak, anggaran harian per kategori dengan pencatatan pengeluaran serta tabungan otomatis, mode terang/gelap, backup dan restore data, serta dukungan PWA untuk instalasi dan penggunaan offline.",
-    image:
-      "https://raw.githubusercontent.com/Davuriko/habit-builder/main/icons/icon-512.png",
+    gallery: [
+      {
+        src: "assets/images/habit-builder-budget.png",
+        alt: "Dashboard anggaran dan target tabungan Habit Builder",
+        caption: "Anggaran bulanan dan target tabungan",
+      },
+      {
+        src: "assets/images/habit-builder-tracker.png",
+        alt: "Pelacak kebiasaan harian Habit Builder",
+        caption: "Pelacak kebiasaan dan progres bulanan",
+      },
+    ],
     link: "https://github.com/Davuriko/habit-builder",
     linkLabel: "Lihat source code di GitHub",
     tech: `<i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i><i class="devicon-javascript-plain colored"></i><i class="fa-solid fa-mobile-screen-button" style="color:#00f3ff;"></i><i class="fa-solid fa-wifi" style="color:#00f3ff;"></i>`,
