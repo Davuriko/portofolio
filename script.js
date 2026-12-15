@@ -431,8 +431,8 @@ const projectData = {
     title: "Analisis Program Makan Bergizi Gratis",
     desc: "Proyek kelompok berupa studi kasus implementasi Program Makan Bergizi Gratis di SMK Muhammadiyah 9 Cidodol, Jakarta Selatan. Kontribusi saya mencakup penyusunan proposal, pengelolaan blog WordPress, dan wawancara dengan narasumber dari pihak sekolah serta dapur SPPG.",
     image: "assets/images/mbg-program.png",
-    link: "https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/",
-    linkLabel: "Lihat proyek di WordPress",
+    link: "https://di-balik-piring-mbg.vercel.app/",
+    linkLabel: "Lihat proyek di website",
     tech: `<i class="fa-solid fa-magnifying-glass" style="color:#00f3ff;"></i><i class="fa-brands fa-wordpress" style="color:#00f3ff;"></i><i class="fa-solid fa-file-lines" style="color:#00f3ff;"></i>`,
   },
   "mbg-podcast": {
@@ -440,8 +440,8 @@ const projectData = {
     title: "Podcast Kewarganegaraan: Program MBG",
     desc: "Mewawancarai narasumber di SMK Muhammadiyah 9 Jakarta dan dapur SPPG sebagai bagian dari proyek podcast tentang pelaksanaan Program Makan Bergizi Gratis. Saya juga mengerjakan blog WordPress dan proposal proyek.",
     image: "assets/images/mbg-program.png",
-    link: "https://daffaabdurrasyidblog.wordpress.com/2026/10/27/podcast-video-grafis/",
-    linkLabel: "Lihat podcast di WordPress",
+    link: "https://di-balik-piring-mbg.vercel.app/",
+    linkLabel: "Lihat podcast di website",
     tech: `<i class="fa-solid fa-microphone" style="color:#00f3ff;"></i><i class="fa-solid fa-comments" style="color:#00f3ff;"></i><i class="fa-brands fa-wordpress" style="color:#00f3ff;"></i>`,
   },
   "mbg-videographic": {
@@ -449,8 +449,8 @@ const projectData = {
     title: "Di Balik Piring MBG",
     desc: "Membuat videografis animasi flat 2D berdurasi sekitar dua menit, dilengkapi dubbing dan teks. Video ini merangkum hasil wawancara dari pihak dapur SPPG dan sekolah mengenai pelaksanaan, tantangan, serta evaluasi Program Makan Bergizi Gratis.",
     image: "assets/images/mbg-program.png",
-    link: "https://daffaabdurrasyidblog.wordpress.com/2026/11/17/video-gravis/",
-    linkLabel: "Lihat videografis di WordPress",
+    link: "https://di-balik-piring-mbg.vercel.app/",
+    linkLabel: "Lihat videografis di website",
     tech: `<i class="fa-solid fa-film" style="color:#c9a84c;"></i><i class="fa-solid fa-microphone-lines" style="color:#c9a84c;"></i><i class="fa-solid fa-closed-captioning" style="color:#c9a84c;"></i>`,
   },
   "sdn-parapat": {
